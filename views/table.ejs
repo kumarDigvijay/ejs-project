@@ -1,0 +1,21 @@
+<%- include('partials/header.ejs') %>
+    <div class="row">
+        <div class="col">
+            <table class="table table-striped table-hover">
+                <% users.forEach(user=>{%>
+                    <tr>
+                        <td>
+                            <%= user.name %>
+                        </td>
+                        <td>
+                            <%= user.age %>
+                        </td>
+                        <td>
+                            <%= user.status %>
+                        </td>
+                        <%})%>
+                    </tr>
+            </table>
+        </div>
+    </div>
+    <%- include('partials/footer.ejs')%>

@@ -1,0 +1,16 @@
+<%- include('partials/header.ejs') %>
+    <div class="row">
+        <div class="col">
+            <form action="/submit" method="post">
+                Enter Name: <input class="form-control" type="text" name="myName" id="" placeholder="enter name">
+                <br>
+                <input class="btn btn-primary" type="submit">
+            </form>
+        </div>
+    </div>
+    <div class="row mt-3">
+        <div class="col bg-success-subtle">
+            <%= message %>
+        </div>
+    </div>
+    <%- include('partials/footer.ejs') %>
